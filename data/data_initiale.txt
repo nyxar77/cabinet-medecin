@@ -1,0 +1,176 @@
+================================================================================
+TABLE: UTILISATEURS
+================================================================================
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+================================================================================
+TABLE: PATIENTS
+================================================================================
+id_patient: 1
+nom: El Alami Omar
+date_naissance: 1994-08-12
+sexe: MASCULIN
+adresse: Hay Riad, Rabat
+telephone: +212661889900
+assurance: CNOPS
+cree_par: SYSTEM
+date_creation: 2026-05-23
+--------------------------------------------------------------------------------
+id_patient: 3
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-23
+--------------------------------------------------------------------------------
+id_patient: 4
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-24
+--------------------------------------------------------------------------------
+id_patient: 5
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-24
+--------------------------------------------------------------------------------
+id_patient: 6
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-24
+--------------------------------------------------------------------------------
+id_patient: 7
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-24
+--------------------------------------------------------------------------------
+id_patient: 8
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-27
+--------------------------------------------------------------------------------
+id_patient: 9
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-27
+--------------------------------------------------------------------------------
+id_patient: 10
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-27
+--------------------------------------------------------------------------------
+id_patient: 11
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-27
+--------------------------------------------------------------------------------
+id_patient: 12
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-27
+--------------------------------------------------------------------------------
+id_patient: 13
+nom: Meryem Alami
+date_naissance: 1998-11-23
+sexe: FEMININ
+adresse: Hassan, Rabat
+telephone: +212677889900
+assurance: CNSS
+cree_par: admin
+date_creation: 2026-05-27
+--------------------------------------------------------------------------------
+
+================================================================================
+
+================================================================================
+
+================================================================================
+
+================================================================================
+
+================================================================================
+TABLE: RENDEZ_VOUS
+================================================================================
+id_rdv: 1
+id_patient: 1
+id_medecin: 1
+date_rdv: 2026-05-31
+heure_rdv: 09:00
+motif: mrid f ....
+statut: HONORE
+--------------------------------------------------------------------------------
+
+TABLE: CONSULTATIONS
+================================================================================
+id_consultation: 1
+id_rdv: 1
+date_consultation: 2026-05-31
+observations: 
+diagnostic: fofoigbofgbfofoigbofgbfofoigbofgb
+ordonnance: 
+--------------------------------------------------------------------------------
